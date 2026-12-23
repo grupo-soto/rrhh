@@ -6,7 +6,7 @@
   const donde = (t) => {
     const b = document.body.dataset, main = document.getElementById('vista'), hoja = document.querySelector('dialog.hoja[open]');
     const h = txt(main?.querySelector('h1')) || txt(document.querySelector('nav [aria-current="page"]')) || 'Inicio', pes = txt(main?.querySelector('.pes [aria-pressed="true"],.pes [aria-selected="true"]'));
-    b.revPagina = [PAG, location.hash.startsWith('#/hoy') ? 'Hoy' : h, pes].filter(Boolean).join(' · ');
+    b.revPagina = [PAG, location.hash.startsWith('#/hoy') ? 'Hoy' : location.hash.startsWith('#/personas/plantilla') ? 'Plantilla' : h, pes].filter(Boolean).join(' · ');
     const s = t?.closest?.('section,.gru,tr'), dentro = hoja && (!t || hoja.contains(t));
     b.revSeccion = dentro ? `Ventana «${hoja.getAttribute('aria-label') || ''}»` : txt(s?.querySelector('h2,h3,b'));
     b.revUrl = location.hash.slice(1);
@@ -19,6 +19,6 @@
   new MutationObserver(() => { coloca(); pie(); }).observe(document.body, { childList: true, subtree: true });
   document.addEventListener('close', coloca, true); pie();
   const c = document.createElement('style');
-  c.textContent = `.rev{--rev-m:#172124!important;--rev-c:#135E73!important;--rev-p:#F7F6F3!important;--rev-t2:#4F5B5F!important;color-scheme:light} .rev :is(.rev-fab,.rev-b,.rev-x,.rev-texto,.rev-nombre,.rev-senal,.rev-guia button){border-radius:8px} .rev :is(.rev-hoja,.rev-pista,.rev-guia){border-radius:12px} .rev .rev-senal span{text-transform:none;letter-spacing:0} .rev .rev-fab{min-height:48px;font-size:16px;font-weight:640;padding:0 16px 0 13px} @media (min-width:1040px){.rev .rev-fab{right:28px;bottom:20px}}`;
+  c.textContent = `.rev{--rev-m:#172124!important;--rev-c:#135E73!important;--rev-p:#F7F6F3!important;--rev-t2:#4F5B5F!important;color-scheme:light} .rev .rev-nombre,.rev .rev-texto{background:#fff!important;color:#172124!important;border-color:#B9B1A5!important} .rev :is(.rev-fab,.rev-b,.rev-x,.rev-texto,.rev-nombre,.rev-senal,.rev-guia button){border-radius:8px} .rev :is(.rev-hoja,.rev-pista,.rev-guia){border-radius:12px} .rev .rev-senal span{text-transform:none;letter-spacing:0} .rev .rev-fab{min-height:48px;font-size:16px;font-weight:640;padding:0 16px 0 13px} @media (min-width:1040px){.rev .rev-fab{right:28px;bottom:20px}}`;
   document.head.append(c);
 })();
