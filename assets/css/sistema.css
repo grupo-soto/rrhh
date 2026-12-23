@@ -1,0 +1,46 @@
+/* Generado por npm run marca desde herramientas/apps/ui/apps.css. No editar aquí. */
+:root{
+  --pizarra:#172124; --piedra:#BFB9B4; --piedra-clara:#E7E3DE;
+  /* fondo → superficie (tarjetas) → superficie-2 (al pasar, dentro de una tarjeta) · hundido (pistas y segmentos) · alzado (lo elegido dentro de lo hundido) */
+  --fondo:#F4F3F0; --superficie:#FFFFFF; --superficie-2:#F7F6F3; --hundido:#ECEAE5; --alzado:#FFFFFF;
+  --linea:#E4E1DB; --linea-2:#D0CBC3;
+  --tinta:#172124; --tinta-2:#465054; --suave:#5B6467;
+  /* acento: lo elegido, las pestañas, el foco y los dibujos */
+  --acento:#135E73; --acento-hover:#0E4B5C; --acento-suave:#E0EDF1; --acento-tinta:#0D4A5B; --sobre-acento:#FFFFFF;
+  /* la acción principal, en tinta (en oscuro, clara) */
+  --accion:#172124; --accion-hover:#2C383C; --sobre-accion:#FFFFFF;
+  /* datos: un color por categoría, siempre en este orden (comprobado para daltonismo con las vecinas) y gris para «otros» */
+  --dato-1:#2563A8; --dato-2:#0E8C7E; --dato-3:#7A5BC7; --dato-4:#C98309; --dato-5:#C2457A; --dato-6:#5E8C2E; --dato-gris:#8A8580;
+  --alerta:#B4381F; --alerta-suave:#F8E5DF; --alerta-tinta:#922B15;
+  --aviso:#805604; --aviso-suave:#F5EBD3;
+  --ok:#2C6E4D; --ok-suave:#DFEDE4;
+  --accion-suave:var(--alerta-suave); --accion-tinta:var(--alerta-tinta);
+  --r-s:10px; --r-m:14px; --r-l:20px; --r-xl:26px;
+  --sombra-suave:0 1px 2px rgba(23,33,36,.04),0 14px 30px -18px rgba(23,33,36,.22);
+  --sombra-flota:0 1px 2px rgba(23,33,36,.06),0 24px 56px -20px rgba(23,33,36,.34);
+  /* la superficie de las tarjetas, con sus tres piezas, para las que pinta cada app */
+  --vidrio:var(--superficie); --vidrio-borde:var(--linea); --vidrio-sombra:0 1px 2px rgba(23,33,36,.03);
+  --anillo:0 0 0 3px rgba(19,94,115,.2);
+  --suave-curva:cubic-bezier(.2,.8,.2,1);
+  --f:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ancho:1280px;
+  color-scheme:light dark;
+}
+@media (min-width:1700px){:root{--ancho:1480px}}
+@media (prefers-color-scheme:dark){:root{
+  --piedra:#8E8781; --piedra-clara:#263031;
+  --fondo:#0E1315; --superficie:#161E21; --superficie-2:#1D272A; --hundido:#212C30; --alzado:#334247;
+  --linea:#253034; --linea-2:#3A494E;
+  --tinta:#ECEAE6; --tinta-2:#B8BFC0; --suave:#919B9D;
+  --acento:#6BBED2; --acento-hover:#8ACFDF; --acento-suave:#17343D; --acento-tinta:#9BD8E6; --sobre-acento:#0B1416;
+  --accion:#ECEAE6; --accion-hover:#FFFFFF; --sobre-accion:#12191B;
+  --dato-1:#5B92DE; --dato-2:#24AE9E; --dato-3:#A18CEB; --dato-4:#CF9836; --dato-5:#DE77A2; --dato-6:#7CAB4C; --dato-gris:#8C9698;
+  --alerta:#F08068; --alerta-suave:#3A211B; --alerta-tinta:#FFAA97;
+  --aviso:#E2B24A; --aviso-suave:#352B1A;
+  --ok:#6CC593; --ok-suave:#183226;
+  --sombra-suave:0 14px 30px -18px rgba(0,0,0,.7);
+  --sombra-flota:0 1px 2px rgba(0,0,0,.3),0 24px 56px -18px rgba(0,0,0,.8);
+  --vidrio-sombra:none;
+  --anillo:0 0 0 3px rgba(107,190,210,.3);
+}}
+
